@@ -1,0 +1,6 @@
+{
+  "name": "HireMind AI",
+  "description": "AI-Powered Recruitment & Applicant Tracking SaaS platform with Gemini RAG, automated resume screening, OpenSearch filters, and Redis caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
